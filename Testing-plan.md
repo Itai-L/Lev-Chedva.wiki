@@ -10,5 +10,4 @@ Testing Use Cases
 | 6| Lending an Item|existing item in inventory with count >0, Manager Permissions| Manager Panel->Lend Item->enter categorial number-> fill details ->submit|items details| items count reduced from from overall quantity of item in inventory & successfully registerd in the borrowed items panel| items count is reduced correctly and thr correct data appears in the borrowed items|Pass
 | 7|Return Item|Manger permissions, item was borrowed|Manager Panel-> return item-> item's categorial number/borrower id->fill details ->submit|items details|item added back to inventory with the correct count| item is removed from borrowed items list and returned to inventory with correct count|pass
 | 8| Future Resarvations| existing item in inventory with count >0, Manager Permissions|Manager Panel->reserve-> categorial number-> fill details->submit|items details|item correctly registerd to reserved items & items reserved quantity correctly updated|item correctly registerd to reserved items & items reserved quantity correctly updated|Pass
-| 9| Open transport event|
-| 10| View Vulenteers|
+| 9| Open transport event|Manager Permissions|Manager Panel->Open new event->fill the form->submnit| event data|event appears in open events to all volunteers to see| form submited correctly and event created visible to all volunteers|Pass
